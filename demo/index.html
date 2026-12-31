@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>matrixmin: which browsers catch the bugs?</title>
+<style>
+:root{--wood:#4a2c1a;--wood2:#6b4327;--paper:#f3ead3;--ink:#2a2018;--soft:#6a5946;--teal:#0f6b62;--rust:#b3401f;--brass:#c79a3f}
+*{box-sizing:border-box}
+body{margin:0;background:#2b1a10;color:var(--ink);font:18px/1.5 Georgia,"Times New Roman",serif}
+main{max-width:1060px;margin:0 auto;padding:28px 20px 48px}
+header{color:#f6ecd6;margin-bottom:22px}
+h1{font-size:clamp(30px,5.4vw,50px);line-height:1.08;margin:0 0 10px;font-weight:400;letter-spacing:-.01em;max-width:26ch;text-wrap:balance}
+header p{margin:0;max-width:62ch;color:#dccbab}
+.cabinet{display:grid;grid-template-columns:270px 1fr;background:linear-gradient(var(--wood2),var(--wood));padding:16px;gap:16px;border-radius:6px;box-shadow:0 16px 40px #0009,inset 0 1px 0 #a87a50}
+.plates{display:flex;flex-direction:column;gap:9px}
+.plates p{color:#f0dfbd;margin:0 0 2px;font-size:16px}
+.plate{font:inherit;font-size:16px;line-height:1.2;text-align:left;padding:10px 12px;border-radius:4px;border:1px solid #2b1a10;background:#59371f;color:#e2cda6;cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:8px;min-height:46px}
+.plate small{font-size:14px;white-space:nowrap}
+.plate[aria-pressed=true]{background:linear-gradient(#e9c777,var(--brass));color:#2a1a08;box-shadow:inset 0 1px 0 #fff6}
+.plate:focus-visible{outline:3px solid #fff;outline-offset:2px}
+.drawer{background:var(--paper);border-radius:3px;padding:16px 18px 14px;box-shadow:inset 0 3px 12px #0006}
+.tally{display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 14px;border-bottom:1px solid #cdbb94;padding-bottom:8px;margin-bottom:12px}
+.tally b{font-size:44px;line-height:1;font-weight:400;font-variant-numeric:tabular-nums}
+.grid{display:grid;grid-template-columns:repeat(20,1fr);gap:7px 4px}
+.grid svg{width:100%;height:auto;display:block;overflow:visible}
+.body{fill:none;stroke:#b9a67e;stroke-width:1.5}.legs{stroke:#c9b88f;stroke-width:1.4;fill:none}.pin{display:none}
+.in .body{fill:var(--teal);stroke:#073f39}.in .legs{stroke:#3b3125}.in .pin{display:block;fill:var(--brass);stroke:#6b4d12}
+.in.rare .body{fill:var(--rust);stroke:#6b210c}
+.key{display:flex;flex-wrap:wrap;gap:4px 20px;margin:12px 0 0;font-size:15px;color:var(--soft)}
+.key span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:50%;margin-right:7px;vertical-align:-1px;background:var(--c);border:1.5px solid var(--b)}
+section.card{background:var(--paper);margin-top:22px;border-radius:4px;padding:22px 24px}
+h2{font-weight:400;font-size:27px;line-height:1.2;margin:0 0 8px}
+section p{max-width:68ch;margin:0 0 12px}section p:last-child{margin-bottom:0}
+table{border-collapse:collapse;width:100%;margin:10px 0 12px}
+th,td{text-align:left;padding:8px 10px 8px 0;border-top:1px solid #d6c59d;vertical-align:top;font-weight:400}
+thead th{border:0;color:var(--soft);font-size:15px;line-height:1.25;vertical-align:bottom}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr:nth-child(3) td,tr:nth-child(3) th{font-weight:700}thead tr th{font-weight:400!important}
+footer{color:#cdb994;font-size:15px;margin-top:20px;max-width:80ch}
+@media(max-width:760px){main{padding:20px 12px 36px}.cabinet{grid-template-columns:1fr;padding:10px;gap:12px}.plates{display:grid;grid-template-columns:1fr 1fr}.plates p{grid-column:1/-1}.plate{padding:8px 10px;font-size:15px}.grid{grid-template-columns:repeat(10,1fr);gap:8px 6px}.drawer{padding:12px}section.card{padding:18px 14px}table,tbody,tr{display:block}thead{display:none}tr{display:grid;grid-template-columns:28px 1fr;padding:8px 0;border-top:1px solid #d6c59d}td,th{border:0;padding:1px 0;font-size:16px}td.n{grid-column:2;text-align:left}td.n::after{content:" " attr(data-l);font-weight:400;color:var(--soft)}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Three browsers catch 98 of the 100 bugs that six find</h1>
+<p>Each beetle is one percent of the real problems found in December 2026: tests that fail in some browsers and pass in others. Switch browsers on and off to see what gets away. Previous Safari is the major version before the current one.</p>
+</header>
+<div class="cabinet">
+<div class="plates" id="plates"><p>Browsers you test in</p></div>
+<div class="drawer">
+<div class="tally" aria-live="polite"><b id="pc"></b><span id="say"></span></div>
+<div class="grid" id="grid" role="img" aria-label="One hundred beetles; the pinned ones are caught"></div>
+<div class="key"><span style="--c:#0f6b62;--b:#073f39">caught</span><span style="--c:#b3401f;--b:#6b210c">caught, and only one browser shows it</span><span style="--c:transparent;--b:#b9a67e">got away</span></div>
+</div>
+</div>
+<section class="card">
+<h2>Chosen in June, checked in December</h2>
+<p>From June's results alone, matrixmin chose Firefox, Chrome on Android and Previous Safari as the smallest set that catches 95%. It caught 97.5% in June and 98.1% of 12,824 problems in December. Among the 2,059 problems that were not there in June, it caught 97.2%.</p>
+<table>
+<thead><tr><th>Browsers</th><th>Best set in June</th><th class="n">Caught in December</th><th class="n">Taking the most failures instead</th></tr></thead>
+<tbody><tr><th scope="row">1</th><td class="set">Previous Safari</td><td class="n" data-l="caught in December">77.5%</td><td class="n" data-l="taking the most failures">77.5%</td></tr><tr><th scope="row">2</th><td class="set">Firefox and Previous Safari</td><td class="n" data-l="caught in December">88.1%</td><td class="n" data-l="taking the most failures">78.7%</td></tr><tr><th scope="row">3</th><td class="set">Firefox, Chrome on Android and Previous Safari</td><td class="n" data-l="caught in December">98.1%</td><td class="n" data-l="taking the most failures">88.7%</td></tr><tr><th scope="row">4</th><td class="set">Chrome, Firefox, Chrome on Android and Previous Safari</td><td class="n" data-l="caught in December">99.1%</td><td class="n" data-l="taking the most failures">98.7%</td></tr><tr><th scope="row">5</th><td class="set">Chrome, Firefox, Safari, Chrome on Android and Previous Safari</td><td class="n" data-l="caught in December">99.7%</td><td class="n" data-l="taking the most failures">99.7%</td></tr><tr><th scope="row">6</th><td class="set">All six</td><td class="n" data-l="caught in December">100.0%</td><td class="n" data-l="taking the most failures">100.0%</td></tr></tbody>
+</table>
+<p>Taking the three browsers with the most failures catches 88.7%, because it picks two versions of Safari that fail the same tests. The middle set of three catches 85.0%. Adding the most helpful browser one at a time finds the same three as the full search.</p>
+<p>Without the previous Safari in the list there is no such overlap. Then the simple rule and the search agree on Firefox, Safari and Chrome on Android, with 97.8%.</p>
+</section>
+<section class="card">
+<h2>One broken run can fool it</h2>
+<p>On 20 September, Chrome on the desktop failed 2,676 tests that no other desktop browser failed. Most of them had passed four days earlier. That run alone makes Chrome and Safari look like the best pair, with 90.9% against 83.2% for Firefox and Safari.</p>
+<p>Give matrixmin both Chrome runs and it drops the tests that changed. Firefox and Safari lead again, with 93.3% against 89.0%.</p>
+</section>
+<section class="card">
+<h2>What this does not tell you</h2>
+<p>A problem counts as caught when a chosen browser fails the same test. It may fail for another reason. If different failures of one test count separately, the three catch 92.7%.</p>
+<p>These tests check web standards, not your site. Use your own results to choose for your own site. The tool also doesn't know how many of your visitors use each browser.</p>
+</section>
+<footer>Results: Web Platform Tests, wpt.fyi, 35,961 tests with a result in all six browsers in December. Tests with a single result, mostly screenshot comparisons, are left out here. No browser was run and no model is used.</footer>
+</main>
+<script>
+const D={"labels":["Chrome","Edge","Firefox","Safari","Chrome on Android","Previous Safari"],"counts":{"44":3364,"40":2092,"32":1254,"19":419,"51":124,"56":181,"23":194,"4":970,"59":651,"62":114,"47":881,"60":399,"61":20,"43":70,"46":78,"55":71,"45":57,"16":829,"2":41,"17":14,"3":120,"36":351,"42":22,"58":8,"18":15,"50":1,"11":1,"1":7,"33":8,"13":2,"12":32,"41":6,"20":37,"8":68,"39":11,"35":33,"24":9,"7":58,"31":25,"15":2,"48":101,"52":10,"53":2,"34":7,"22":5,"27":7,"54":2,"21":7,"28":6,"5":14,"57":16,"9":1,"6":1,"37":3,"38":1,"10":1,"49":1},"beetles":[47,47,47,47,47,47,47,55,59,59,59,59,59,62,23,23,43,46,51,60,60,60,7,19,19,19,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,44,56,3,36,36,36,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,40,48,4,4,4,4,4,4,4,4,8,16,16,16,16,16,16,16,32,32,32,32,32,32,32,32,32,32],"pick":[2,4,5]},on=new Set(D.pick),total=Object.values(D.counts).reduce((a,b)=>a+b,0);
+const $=id=>document.getElementById(id);
+$("grid").innerHTML=D.beetles.map(m=>`<svg viewBox="0 0 30 38" data-m="${m}"><path class="legs" d="M9 14 2 9M8 21H1M9 27l-7 6M21 14l7-5M22 21h7M21 27l7 6M12 6 9 1M18 6l3-5"/><ellipse class="body" cx="15" cy="22" rx="8" ry="12"/><circle class="body" cx="15" cy="8.500" r="4.500"/><path class="legs" d="M15 12v21"/><circle class="pin" cx="15" cy="17" r="2.600"/></svg>`).join("");
+const bits=m=>m.toString(2).split("1").length-1,mask=()=>[...on].reduce((a,i)=>a|1<<i,0);
+const caught=k=>Object.entries(D.counts).reduce((a,[m,c])=>a+(m&k?c:0),0);
+D.labels.forEach((name,i)=>{const b=document.createElement("button");b.className="plate";b.type="button";b.innerHTML=`<span>${name}</span><small></small>`;b.onclick=()=>{on.has(i)?on.delete(i):on.add(i);draw()};$("plates").append(b)});
+function draw(){const k=mask(),c=caught(k);
+$("pc").textContent=(100*c/total).toFixed(1)+"%";
+$("say").textContent=`caught by ${on.size} of 6 browsers. ${(total-c).toLocaleString("en")} of ${total.toLocaleString("en")} problems got away.`;
+document.querySelectorAll("#grid svg").forEach(s=>{const m=+s.dataset.m;s.setAttribute("class",(m&k?"in":"")+(bits(m)==1?" rare":""))});
+document.querySelectorAll(".plate").forEach((b,i)=>{b.setAttribute("aria-pressed",on.has(i));const x=1<<i,diff=on.has(i)?c-caught(k&~x):caught(k|x)-c;b.lastChild.textContent=(on.has(i)?"adds ":"would add ")+(100*diff/total).toFixed(1)+"%"})}
+draw();
+</script>
+</body>
+</html>

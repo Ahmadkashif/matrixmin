@@ -1,0 +1,301 @@
+{
+ "columns": {
+  "june": [
+   "chrome",
+   "edge",
+   "firefox",
+   "safari",
+   "chrome-android",
+   "safari-previous"
+  ],
+  "september": [
+   "chrome",
+   "edge",
+   "firefox",
+   "safari",
+   "chrome-android",
+   "safari-previous",
+   "chrome-again"
+  ],
+  "december": [
+   "chrome",
+   "edge",
+   "firefox",
+   "safari",
+   "chrome-android",
+   "safari-previous",
+   "safari-preview",
+   "firefox-beta",
+   "webkitgtk",
+   "firefox-android"
+  ]
+ },
+ "edited": {
+  "june": 1556,
+  "september": 3061,
+  "december": 2728
+ },
+ "runs": {
+  "june/chrome": {
+   "id": 5204881530159104,
+   "browser_version": "149.0.7827.54",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "9bbd6235e4",
+   "time_start": "2026-06-07T05:00:48.448Z",
+   "results_url": "https://storage.googleapis.com/wptd/9bbd6235e4afc93848b156f7ac467cde3ba6ef74/chrome-149.0.7827.54-linux-22.04-bcca081984-summary_v2.json.gz"
+  },
+  "june/edge": {
+   "id": 5098003349372928,
+   "browser_version": "149.0.4022.52",
+   "os_name": "win",
+   "os_version": "10.0",
+   "revision": "1c48107720",
+   "time_start": "2026-06-08T05:07:59.962Z",
+   "results_url": "https://storage.googleapis.com/wptd/1c48107720ef32bd1192d19d92ed5f80c9b625d0/edge-149.0.4022.52-win-10.0-29357cb7da-summary_v2.json.gz"
+  },
+  "june/firefox": {
+   "id": 5136858106560512,
+   "browser_version": "151.0.3",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "9bbd6235e4",
+   "time_start": "2026-06-07T06:57:23.865Z",
+   "results_url": "https://storage.googleapis.com/wptd/9bbd6235e4afc93848b156f7ac467cde3ba6ef74/firefox-151.0.3-linux-22.04-be01e5220f-summary_v2.json.gz"
+  },
+  "june/safari": {
+   "id": 6315851358928896,
+   "browser_version": "26.5 (21624.2.5.11.4)",
+   "os_name": "mac",
+   "os_version": "26.5",
+   "revision": "9bbd6235e4",
+   "time_start": "2026-06-07T07:13:42.862Z",
+   "results_url": "https://storage.googleapis.com/wptd/9bbd6235e4afc93848b156f7ac467cde3ba6ef74/safari-26.5__21624.2.5.11.4_-mac-26.5-56580d4bb1-summary_v2.json.gz"
+  },
+  "june/chrome-android": {
+   "id": 6212817341644800,
+   "browser_version": "149.0.7827.59",
+   "os_name": "android",
+   "os_version": "15",
+   "revision": "63a3c259d8",
+   "time_start": "2026-06-07T09:15:48.311Z",
+   "results_url": "https://storage.googleapis.com/wptd/63a3c259d8e1898fad361107ffc913d7e8d6cf47/chrome_android-149.0.7827.59-android-15-3cdd4e528c-summary_v2.json.gz"
+  },
+  "june-again/chrome": {
+   "id": 5190950736625664,
+   "browser_version": "149.0.7827.54",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "07065268a2",
+   "time_start": "2026-06-04T05:09:05.953Z",
+   "results_url": "https://storage.googleapis.com/wptd/07065268a2722c02c61d76065e7c2dbb3e4aaa82/chrome-149.0.7827.54-linux-22.04-a2a0cfe996-summary_v2.json.gz"
+  },
+  "june-again/firefox": {
+   "id": 5072755988103168,
+   "browser_version": "151.0.3",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "07065268a2",
+   "time_start": "2026-06-04T06:47:40.818Z",
+   "results_url": "https://storage.googleapis.com/wptd/07065268a2722c02c61d76065e7c2dbb3e4aaa82/firefox-151.0.3-linux-22.04-3a92b42b84-summary_v2.json.gz"
+  },
+  "june-again/safari": {
+   "id": 5189631242141696,
+   "browser_version": "26.5 (21624.2.5.11.4)",
+   "os_name": "mac",
+   "os_version": "26.5",
+   "revision": "07065268a2",
+   "time_start": "2026-06-04T05:03:14.386Z",
+   "results_url": "https://storage.googleapis.com/wptd/07065268a2722c02c61d76065e7c2dbb3e4aaa82/safari-26.5__21624.2.5.11.4_-mac-26.5-abc309eb22-summary_v2.json.gz"
+  },
+  "september/chrome": {
+   "id": 5203012820926464,
+   "browser_version": "153.0.8010.52",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "bc93a431dd",
+   "time_start": "2026-09-20T04:59:11.886Z",
+   "results_url": "https://storage.googleapis.com/wptd/bc93a431ddd2e301dece2c6346eb23858aa487a8/chrome-153.0.8010.52-linux-22.04-30473456aa-summary_v2.json.gz"
+  },
+  "september/edge": {
+   "id": 5083034822115328,
+   "browser_version": "153.0.4234.48",
+   "os_name": "win",
+   "os_version": "10.0",
+   "revision": "bc93a431dd",
+   "time_start": "2026-09-20T04:55:30.134Z",
+   "results_url": "https://storage.googleapis.com/wptd/bc93a431ddd2e301dece2c6346eb23858aa487a8/edge-153.0.4234.48-win-10.0-7efb9bb82e-summary_v2.json.gz"
+  },
+  "september/firefox": {
+   "id": 6280172163825664,
+   "browser_version": "156.0",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "bc93a431dd",
+   "time_start": "2026-09-20T07:02:24.334Z",
+   "results_url": "https://storage.googleapis.com/wptd/bc93a431ddd2e301dece2c6346eb23858aa487a8/firefox-156.0-linux-22.04-5476c8c6c2-summary_v2.json.gz"
+  },
+  "september/safari": {
+   "id": 5090836361773056,
+   "browser_version": "27.0 (22625.1.29.11.27)",
+   "os_name": "mac",
+   "os_version": "27.0",
+   "revision": "bc93a431dd",
+   "time_start": "2026-09-20T04:49:45.199Z",
+   "results_url": "https://storage.googleapis.com/wptd/bc93a431ddd2e301dece2c6346eb23858aa487a8/safari-27.0__22625.1.29.11.27_-mac-27.0-c61e3fc6f4-summary_v2.json.gz"
+  },
+  "september/chrome-android": {
+   "id": 6195185934663680,
+   "browser_version": "153.0.8010.47",
+   "os_name": "android",
+   "os_version": "15",
+   "revision": "2c948ca7cd",
+   "time_start": "2026-09-16T09:51:52.463Z",
+   "results_url": "https://storage.googleapis.com/wptd/2c948ca7cd1a9bff711cdc8e5b2406fd10041ef8/chrome_android-153.0.8010.47-android-15-78233c581d-summary_v2.json.gz"
+  },
+  "december/chrome": {
+   "id": 5894267609022464,
+   "browser_version": "159.0.8154.112",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "378208ebc4",
+   "time_start": "2026-12-18T00:39:00.637Z",
+   "results_url": "https://storage.googleapis.com/wptd/378208ebc46feee452369329e2c06599f1d27ac8/chrome-159.0.8154.112-linux-22.04-49eac26d0c-summary_v2.json.gz"
+  },
+  "december/edge": {
+   "id": 4918854590136320,
+   "browser_version": "159.0.4402.72",
+   "os_name": "win",
+   "os_version": "11.26100",
+   "revision": "6b199f22bf",
+   "time_start": "2026-12-19T05:06:41.836Z",
+   "results_url": "https://storage.googleapis.com/wptd/6b199f22bf686136202e5c769181b37d5eff4fea/edge-159.0.4402.72-win-11.26100-bc8dbabb40-summary_v2.json.gz"
+  },
+  "december/firefox": {
+   "id": 6233913085919232,
+   "browser_version": "162.0.1",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "378208ebc4",
+   "time_start": "2026-12-18T03:31:27.895Z",
+   "results_url": "https://storage.googleapis.com/wptd/378208ebc46feee452369329e2c06599f1d27ac8/firefox-162.0.1-linux-22.04-07c4fb7b6a-summary_v2.json.gz"
+  },
+  "december/safari": {
+   "id": 5932233467363328,
+   "browser_version": "27.3 (22626.1.17.11.6)",
+   "os_name": "mac",
+   "os_version": "27.30",
+   "revision": "378208ebc4",
+   "time_start": "2026-12-18T00:29:03.645Z",
+   "results_url": "https://storage.googleapis.com/wptd/378208ebc46feee452369329e2c06599f1d27ac8/safari-27.3__22626.1.17.11.6_-mac-27.30-d355319ce9-summary_v2.json.gz"
+  },
+  "december/chrome-android": {
+   "id": 6196131558850560,
+   "browser_version": "160.0.8195.60",
+   "os_name": "android",
+   "os_version": "15",
+   "revision": "87cad1c4fe",
+   "time_start": "2026-12-18T09:26:57.18Z",
+   "results_url": "https://storage.googleapis.com/wptd/87cad1c4fe320ea56e809e8ab3718ebb61b4636e/chrome_android-160.0.8195.60-android-15-23bb580cdf-summary_v2.json.gz"
+  },
+  "june/safari-previous": {
+   "id": 5487370553262080,
+   "browser_version": "18.6 (20621.3.11.11.3)",
+   "os_name": "mac",
+   "os_version": "15.6",
+   "revision": "7b8cf4a0bc",
+   "time_start": "2025-09-10T01:58:52.629Z",
+   "results_url": "https://storage.googleapis.com/wptd/7b8cf4a0bcbbce90869b96dbeb7e9790c19355c1/safari-18.6__20621.3.11.11.3_-mac-15.6-2b4caad9c2-summary_v2.json.gz"
+  },
+  "september/safari-previous": {
+   "id": 5177868773752832,
+   "browser_version": "26.6 (21624.4.5.11.5)",
+   "os_name": "mac",
+   "os_version": "26.6",
+   "revision": "39371374c6",
+   "time_start": "2026-09-16T04:45:09.719Z",
+   "results_url": "https://storage.googleapis.com/wptd/39371374c6d1f4b06c5652ba85cffd80c6689d9b/safari-26.6__21624.4.5.11.5_-mac-26.6-5496347a06-summary_v2.json.gz"
+  },
+  "december/safari-previous": {
+   "id": 5177868773752832,
+   "browser_version": "26.6 (21624.4.5.11.5)",
+   "os_name": "mac",
+   "os_version": "26.6",
+   "revision": "39371374c6",
+   "time_start": "2026-09-16T04:45:09.719Z",
+   "results_url": "https://storage.googleapis.com/wptd/39371374c6d1f4b06c5652ba85cffd80c6689d9b/safari-26.6__21624.4.5.11.5_-mac-26.6-5496347a06-summary_v2.json.gz"
+  },
+  "december/webkitgtk": {
+   "id": 5159638375596032,
+   "browser_version": "2.54.4",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "d581171fe9",
+   "time_start": "2026-12-21T08:29:16.64Z",
+   "results_url": "https://storage.googleapis.com/wptd/d581171fe9abf74946bfce26e7ca9320bbd99040/webkitgtk_minibrowser-2.54.4-linux-22.04-8fa094c1d5-summary_v2.json.gz"
+  },
+  "december/firefox-android": {
+   "id": 5081030877511680,
+   "browser_version": "164.0a1-nightly",
+   "os_name": "android",
+   "os_version": "14",
+   "revision": "378208ebc4",
+   "time_start": "2026-12-18T01:17:57.718Z",
+   "results_url": "https://storage.googleapis.com/wptd/378208ebc46feee452369329e2c06599f1d27ac8/firefox_android-164.0a1-nightly-android-14-64456bbc7b-summary_v2.json.gz"
+  },
+  "june/safari-preview": {
+   "id": 5160559145385984,
+   "browser_version": "244 preview",
+   "os_name": "mac",
+   "os_version": "26.5",
+   "revision": "1c48107720",
+   "time_start": "2026-06-07T19:46:58.35Z",
+   "results_url": "https://storage.googleapis.com/wptd/1c48107720ef32bd1192d19d92ed5f80c9b625d0/safari-244_preview-mac-26.5-bc7522fe86-summary_v2.json.gz"
+  },
+  "june/firefox-beta": {
+   "id": 5139471191506944,
+   "browser_version": "152.0b8",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "9bbd6235e4",
+   "time_start": "2026-06-07T06:46:46.279Z",
+   "results_url": "https://storage.googleapis.com/wptd/9bbd6235e4afc93848b156f7ac467cde3ba6ef74/firefox-152.0b8-linux-22.04-d51626520c-summary_v2.json.gz"
+  },
+  "december/safari-preview": {
+   "id": 6524626537283584,
+   "browser_version": "259 preview",
+   "os_name": "mac",
+   "os_version": "27.30",
+   "revision": "b9ac1bb451",
+   "time_start": "2026-12-18T17:42:29.33Z",
+   "results_url": "https://storage.googleapis.com/wptd/b9ac1bb451865da1c225c10d9bb2cac27c8fe652/safari-259_preview-mac-27.30-10c37a183a-summary_v2.json.gz"
+  },
+  "december/firefox-beta": {
+   "id": 6575269125816320,
+   "browser_version": "163.0b5",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "378208ebc4",
+   "time_start": "2026-12-18T03:44:20.929Z",
+   "results_url": "https://storage.googleapis.com/wptd/378208ebc46feee452369329e2c06599f1d27ac8/firefox-163.0b5-linux-22.04-7445c3d8a6-summary_v2.json.gz"
+  },
+  "june/chrome-then": {
+   "id": 6303772365291520,
+   "browser_version": "140.0.7339.82",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "7b8cf4a0bc",
+   "time_start": "2025-09-10T02:02:23.527Z",
+   "results_url": "https://storage.googleapis.com/wptd/7b8cf4a0bcbbce90869b96dbeb7e9790c19355c1/chrome-140.0.7339.82-linux-22.04-1c20022682-summary_v2.json.gz"
+  },
+  "december/chrome-then": {
+   "id": 6218787115499520,
+   "browser_version": "153.0.8010.47",
+   "os_name": "linux",
+   "os_version": "22.04",
+   "revision": "39371374c6",
+   "time_start": "2026-09-16T05:17:39.891Z",
+   "results_url": "https://storage.googleapis.com/wptd/39371374c6d1f4b06c5652ba85cffd80c6689d9b/chrome-153.0.8010.47-linux-22.04-9f808326b2-summary_v2.json.gz"
+  }
+ }
+}
